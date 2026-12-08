@@ -1,0 +1,13 @@
+{
+  "id": "./",
+  "name": "马来语 · 每日词汇",
+  "short_name": "马来语词汇",
+  "description": "导入马来语词汇，每日学习与复习，三轮练习记牢单词。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f5f1",
+  "theme_color": "#f6f5f1",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
